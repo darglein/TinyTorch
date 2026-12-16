@@ -877,8 +877,8 @@ int64_t pre_allocate_vram(int64_t requested)
     {
         std::cout << "pre_allocate_vram requested " << ((double)requested / (1024 * 1024)) << "MiB allocated "
                   << ((double)allocated / (1024 * 1024)) << "MiB" << std::endl;
+        prealloc_print_debug_line();
     }
-    prealloc_print_debug_line();
     return allocated;
 }
 
